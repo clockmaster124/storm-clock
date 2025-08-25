@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Storm Clock — Dark & Gold</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#0b0b10" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="brand" aria-label="App title">
+      <span class="logo">⚡</span>
+      <span>Storm Clock</span>
+    </header>
+
+    <section class="clock-card" role="group" aria-label="Digital clock">
+      <div class="glow-ring" aria-hidden="true"></div>
+
+      <div class="time" aria-live="polite" aria-atomic="true">
+        <span class="hh" id="hh">00</span>
+        <span class="sep">:</span>
+        <span class="mm" id="mm">00</span>
+        <span class="sep">:</span>
+        <span class="ss" id="ss">00</span>
+        <span class="ampm" id="ampm"></span>
+      </div>
+
+      <div class="date-row">
+        <span id="weekday">Monday</span>,
+        <span id="date">01 Jan 2000</span>
+      </div>
+
+      <div class="tz-row">
+        <span class="tz-dot" aria-hidden="true"></span>
+        <span id="tzname">Timezone</span>
+      </div>
+
+      <div class="controls">
+        <button id="toggleFormat" class="btn" aria-pressed="false" title="Toggle 12/24-hour">
+          24h
+        </button>
+        <button id="toggleSeconds" class="btn" aria-pressed="true" title="Show/Hide seconds">
+          :sec
+        </button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      Made for <strong>Storm</strong> · Local time auto-detected
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
